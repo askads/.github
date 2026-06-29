@@ -1,13 +1,13 @@
-<p align="center">
-  <img src="./hero.png" alt="Ask Ads — AI-аналитик для Яндекс Директа и VK Ads" width="100%">
-</p>
-
 <h1 align="center">Ask Ads</h1>
 
 <p align="center">
   AI-аналитик для <b>Яндекс Директа</b> и <b>VK&nbsp;Ads</b> — задайте вопрос
   о рекламе обычными словами и получите ответ за секунды.<br>
   Без таблиц, выгрузок и ручной аналитики.
+</p>
+
+<p align="center">
+  <img src="./hero.png" alt="Ask Ads — AI-аналитик для Яндекс Директа и VK Ads" width="100%">
 </p>
 
 <p align="center"><a href="https://askads.ru"><b>askads.ru →</b></a></p>
